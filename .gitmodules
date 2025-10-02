@@ -1,0 +1,6 @@
+[submodule "facebook-be"]
+	path = facebook-be
+	url = git@github.com:GiaLongDangPham/facebook-be.git
+[submodule "facebook-fe"]
+	path = facebook-fe
+	url = git@github.com:GiaLongDangPham/facebook-fe.git
